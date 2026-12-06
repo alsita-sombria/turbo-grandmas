@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://dkreduqtoey7f"]
+
+[ext_resource type="PackedScene" uid="uid://da7lt1hmuamlm" path="res://scenes/mapas/mapa_pruebas.tscn" id="1_m2k7f"]
+[ext_resource type="PackedScene" uid="uid://bkxcjdgjwbsql" path="res://scenes/characters/player.tscn" id="2_rw5wm"]
+
+[node name="pruebas" type="Node2D" unique_id=1216644246]
+
+[node name="mapa_pruebas" parent="." unique_id=1234288707 instance=ExtResource("1_m2k7f")]
+
+[node name="player" parent="." unique_id=754494966 instance=ExtResource("2_rw5wm")]
+position = Vector2(31, -165)
