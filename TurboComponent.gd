@@ -4,7 +4,7 @@ extends Node
 #variables que se usaran para controlar el consumo, potencia y cantidad de turbo
 @export var cantidad_turbo:float = 100.0
 @export var consumo:float = 10.0
-@export var potencia:float = 10000.0
+@export var potencia:float = 20000.0
 
 #variable que define si el turbo esta activo o no
 var turbo_activo:bool = false

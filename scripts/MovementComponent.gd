@@ -20,6 +20,7 @@ func salto(velocity: Vector2, jump_pressed: bool, on_floor:bool):
 func movimiento_horizontal(velocity:Vector2, direction:float, turbo_activo:bool, potencia:float, delta:float):
 	#if turbo_activo and direction != 0.0:
 		#velocity.x *= 1.0 + (potencia - 1.0) * delta
+	
 	var tope := potencia if turbo_activo else max_speed
 	if direction:
 		velocity.x = move_toward(velocity.x, direction * tope, aceleration * delta)
