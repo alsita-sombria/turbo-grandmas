@@ -1,0 +1,54 @@
+[gd_scene format=3 uid="uid://bkxcjdgjwbsql"]
+
+[ext_resource type="Script" uid="uid://d1dkg3lhhj3ci" path="res://scripts/player.gd" id="1_onrkg"]
+[ext_resource type="Texture2D" uid="uid://ca3bx6umfhq17" path="res://icon.svg" id="2_i3pqv"]
+[ext_resource type="Script" uid="uid://ch3kp3xphxwfw" path="res://scripts/TurboComponent.gd" id="4_dyp2m"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_hqtel"]
+size = Vector2(115, 114)
+
+[sub_resource type="GDScript" id="GDScript_76oj4"]
+script/source = "class_name MovementComponent
+extends Node
+
+var JUMP_VELOCITY: float = -450.0
+
+func gravedad_aplicada(velocity: Vector2, gravedad: Vector2, on_floor: bool, delta: float) -> Vector2:
+	if not on_floor:
+		velocity += gravedad * delta
+	return velocity
+
+func salto(velocity: Vector2, jump_pressed: bool, on_floor: bool) -> Vector2:
+	if jump_pressed and on_floor:
+		velocity.y = JUMP_VELOCITY
+	return velocity
+
+func movimiento_horizontal(velocity: Vector2, direction: float, delta: float) -> Vector2:
+	pass
+"
+
+[node name="Player" type="CharacterBody2D" unique_id=754494966]
+script = ExtResource("1_onrkg")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=209632848]
+texture = ExtResource("2_i3pqv")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=831845383]
+position = Vector2(-0.5, -1)
+shape = SubResource("RectangleShape2D_hqtel")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=879349595]
+
+[node name="MovementComponent" type="Node" parent="." unique_id=1118012902]
+script = SubResource("GDScript_76oj4")
+JUMP_VELOCITY = null
+max_speed = null
+aceleracion = null
+friccion = null
+umbral_velocidad = null
+frenado_giro = null
+metadata/_custom_type_script = "uid://djayg3tcvppn0"
+
+[node name="TurboComponent" type="Node" parent="." unique_id=1518153559]
+script = ExtResource("4_dyp2m")
+metadata/_custom_type_script = "uid://ch3kp3xphxwfw"

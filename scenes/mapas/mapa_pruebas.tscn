@@ -1,22 +1,20 @@
 [gd_scene format=3 uid="uid://da7lt1hmuamlm"]
 
-[ext_resource type="Texture2D" uid="uid://ca3bx6umfhq17" path="res://icon.svg" id="1_ad5ek"]
+[ext_resource type="Texture2D" uid="uid://nnap2lj56y2f" path="res://art/Sprites/mapa_temp.png" id="1_b5gjb"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_fc1n5"]
-size = Vector2(124, 123)
+size = Vector2(4032.2573, 456.5)
 
 [node name="mapa_pruebas" type="Node2D" unique_id=1234288707]
-scale = Vector2(200, 1)
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=989404711]
-modulate = Color(1, 0, 1, 1)
-self_modulate = Color(1, 0, 1, 1)
-texture = ExtResource("1_ad5ek")
+scale = Vector2(0.43197122, 0.503519)
+texture = ExtResource("1_b5gjb")
 
 [node name="StaticBody2D" type="StaticBody2D" parent="Sprite2D" unique_id=1733026984]
 position = Vector2(-0.49612355, 0)
 scale = Vector2(0.99224806, 1)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Sprite2D/StaticBody2D" unique_id=552885413]
-position = Vector2(0, -0.5)
+position = Vector2(-3.0271597, 771.75)
 shape = SubResource("RectangleShape2D_fc1n5")

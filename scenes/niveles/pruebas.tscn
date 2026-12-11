@@ -5,10 +5,41 @@
 
 [node name="pruebas" type="Node2D" unique_id=1216644246]
 
-[node name="mapa_pruebas" parent="." unique_id=1234288707 instance=ExtResource("1_m2k7f")]
+[node name="mapa_pruebas3" parent="." unique_id=790198968 instance=ExtResource("1_m2k7f")]
+position = Vector2(3455, 0)
+
+[node name="mapa_pruebas4" parent="mapa_pruebas3" unique_id=1234288707 instance=ExtResource("1_m2k7f")]
+position = Vector2(3455, 0)
+metadata/_scene_painted = true
+
+[node name="mapa_pruebas5" parent="mapa_pruebas3" unique_id=406212363 instance=ExtResource("1_m2k7f")]
+position = Vector2(5183, 0)
+metadata/_scene_painted = true
+
+[node name="mapa_pruebas6" parent="mapa_pruebas3" unique_id=1556835351 instance=ExtResource("1_m2k7f")]
+position = Vector2(6911, 0)
+metadata/_scene_painted = true
+
+[node name="mapa_pruebas7" parent="mapa_pruebas3" unique_id=1497773475 instance=ExtResource("1_m2k7f")]
+position = Vector2(8639, 0)
+metadata/_scene_painted = true
+
+[node name="mapa_pruebas8" parent="mapa_pruebas3" unique_id=1348436842 instance=ExtResource("1_m2k7f")]
+position = Vector2(10328, 0)
+metadata/_scene_painted = true
+
+[node name="mapa_pruebas" parent="mapa_pruebas3/mapa_pruebas8" unique_id=1057419563 instance=ExtResource("1_m2k7f")]
+position = Vector2(1729, 0)
+metadata/_scene_painted = true
+
+[node name="mapa_pruebas2" parent="mapa_pruebas3" unique_id=206187663 instance=ExtResource("1_m2k7f")]
+position = Vector2(-1727, 0)
+
+[node name="mapa_pruebas" parent="mapa_pruebas3" unique_id=153754820 instance=ExtResource("1_m2k7f")]
+position = Vector2(-3455, 0)
+
+[node name="mapa_pruebas4" parent="mapa_pruebas3/mapa_pruebas" unique_id=221117160 instance=ExtResource("1_m2k7f")]
+position = Vector2(5182, 0)
 
 [node name="player" parent="." unique_id=754494966 instance=ExtResource("2_rw5wm")]
-position = Vector2(50, -208)
-
-[node name="mapa_pruebas2" parent="." unique_id=206187663 instance=ExtResource("1_m2k7f")]
-position = Vector2(20242, 6)
+position = Vector2(239, 5)

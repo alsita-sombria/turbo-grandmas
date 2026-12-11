@@ -81,9 +81,9 @@ derecha={
 "meta_pressed": false,
 "pressed": false,
 "keycode": 0,
-"physical_keycode": 68,
+"physical_keycode": 4194321,
 "key_label": 0,
-"unicode": 100,
+"unicode": 0,
 "location": 0,
 "echo": false,
 "script": null
