@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bw50kd3c0xfhb"
-path="res://.godot/imported/paco.png-054caa48907b3804b1f84f3c7ab2e035.ctex"
+uid="uid://bpl7iajtxevuh"
+path="res://.godot/imported/paco.png-04db93d3e9f7a28fe07c35293e72bc01.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://art/Sprites/paco.png"
-dest_files=["res://.godot/imported/paco.png-054caa48907b3804b1f84f3c7ab2e035.ctex"]
+source_file="res://art/Sprites/personajes/paco.png"
+dest_files=["res://.godot/imported/paco.png-04db93d3e9f7a28fe07c35293e72bc01.ctex"]
 
 [params]
 

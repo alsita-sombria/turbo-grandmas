@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dqwa5pfc4ao23"
-path="res://.godot/imported/nino.png-33a0940adf2a12893bba6050af7d548c.ctex"
+uid="uid://bl07g6wumqrtp"
+path="res://.godot/imported/anciana.png-4e953e53493eb5977cbb4cde6de52860.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://art/Sprites/nino.png"
-dest_files=["res://.godot/imported/nino.png-33a0940adf2a12893bba6050af7d548c.ctex"]
+source_file="res://art/Sprites/personajes/anciana.png"
+dest_files=["res://.godot/imported/anciana.png-4e953e53493eb5977cbb4cde6de52860.ctex"]
 
 [params]
 

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://nnap2lj56y2f"
-path="res://.godot/imported/mapa_temp.png-74a41e1ff0648ec315ea47bd6ee0bf68.ctex"
+uid="uid://ckgi0ihnwb86f"
+path="res://.godot/imported/flecha.png-137c08a32c57153a7bdd2cc5ac5c72f9.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://art/Sprites/mapa_temp.png"
-dest_files=["res://.godot/imported/mapa_temp.png-74a41e1ff0648ec315ea47bd6ee0bf68.ctex"]
+source_file="res://art/ui/flecha.png"
+dest_files=["res://.godot/imported/flecha.png-137c08a32c57153a7bdd2cc5ac5c72f9.ctex"]
 
 [params]
 
