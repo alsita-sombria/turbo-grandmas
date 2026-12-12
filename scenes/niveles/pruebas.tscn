@@ -42,4 +42,4 @@ position = Vector2(-3455, 0)
 position = Vector2(5182, 0)
 
 [node name="player" parent="." unique_id=754494966 instance=ExtResource("2_rw5wm")]
-position = Vector2(239, 5)
+position = Vector2(207, -188)

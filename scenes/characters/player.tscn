@@ -1,24 +1,47 @@
 [gd_scene format=3 uid="uid://bkxcjdgjwbsql"]
 
 [ext_resource type="Script" uid="uid://d1dkg3lhhj3ci" path="res://scripts/player.gd" id="1_onrkg"]
-[ext_resource type="Texture2D" uid="uid://ca3bx6umfhq17" path="res://icon.svg" id="2_i3pqv"]
+[ext_resource type="Texture2D" uid="uid://bl07g6wumqrtp" path="res://art/Sprites/personajes/anciana.png" id="2_76oj4"]
 [ext_resource type="Script" uid="uid://xcp0wmoqr347" path="res://scripts/MaquinaEstados.gd" id="4_atpat"]
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_hqtel"]
-size = Vector2(115, 114)
+[sub_resource type="SpriteFrames" id="SpriteFrames_dyp2m"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_76oj4")
+}],
+"loop": 1,
+"name": &"IDLE",
+"speed": 5.0
+}]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_76oj4"]
+radius = 15.0
+height = 60.0
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_dyp2m"]
+radius = 27.0
 
 [node name="Player" type="CharacterBody2D" unique_id=754494966]
 script = ExtResource("1_onrkg")
 
-[node name="Sprite2D" type="Sprite2D" parent="." unique_id=209632848]
-texture = ExtResource("2_i3pqv")
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=964768671]
+position = Vector2(-2.0000002, 12)
+scale = Vector2(0.06637501, 0.07470832)
+sprite_frames = SubResource("SpriteFrames_dyp2m")
+animation = &"IDLE"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=831845383]
-position = Vector2(-0.5, -1)
-shape = SubResource("RectangleShape2D_hqtel")
+position = Vector2(-26, 25)
+shape = SubResource("CapsuleShape2D_76oj4")
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=879349595]
 
-[node name="MaquinaEstados" type="Node" parent="." unique_id=2106683778]
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="." unique_id=1539822652]
+position = Vector2(5, -6)
+shape = SubResource("CircleShape2D_dyp2m")
+
+[node name="MaquinaEstados" type="Node" parent="." unique_id=2106683778 node_paths=PackedStringArray("sprite")]
 script = ExtResource("4_atpat")
+sprite = NodePath("../AnimatedSprite2D")
 metadata/_custom_type_script = "uid://xcp0wmoqr347"
